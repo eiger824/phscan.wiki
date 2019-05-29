@@ -19,9 +19,9 @@ Note 1: The port range shall be applied using one the following formats: "start:
 "start-end" or "start,end"
 Note 2: Subnets shall be specified using CIDR notation: "SUBNET/MASK"
 
-Example usage 1: phscan -p 20:30 -H 192.168.1.1         Do a port scan from 20 to 30 on the given host
-Example usage 2: phscan -p 80    -H 192.168.1.0/24      Do a host scan in search for open port 80
-Example usage 3: phscan -p 10,20 -H 192.168.1.0/24      Perform both port and host scans
+Example usage 1: phscan -p 20:30  192.168.1.1         Do a port scan from 20 to 30 on the given host
+Example usage 2: phscan -p 80     192.168.1.0/24      Do a host scan in search for open port 80
+Example usage 3: phscan -p 10,20  192.168.1.0/24      Perform both port and host scans
 ```
 
 Modes of operation are port range on a single host (Example usage 1), single port on a given subnet (Example usage 2) and port range on a given subnet (Example usage 3). These are basic examples, but combinations shall be tried, e.g.:
