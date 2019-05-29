@@ -1,4 +1,4 @@
-# PHSCAN - A lightweight port scanner written in C!
+# PHSCAN - A lightweight port scanner written in C.
 
 ## Mode of operation
 
@@ -31,3 +31,11 @@ phscan -c -V -p 150-3000 www.google.se 10.10.10.128/25 www.github.com
 ```
 
 , where _phscan_ will scan the port range [150-3000] on the specified hosts, printing verbose information and showing colorized output. Note that, by default, if no (-V) is provided, only open ports will be shown. If all ports (i.e., closed ones) are to be shown as well, (-V) must be used.
+
+
+## Limitations
+Although the current version is functional, the port scanning technique used is the TCP connect(), i.e., a full three-way-handshake. This is of course slow and requires more packets to be sent to the server. Other techniques e.g. half-open shall be implemented in the future.
+
+## TODO
+* Implement threaded scan
+* Support more scanning techniques
