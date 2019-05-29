@@ -1,4 +1,4 @@
-# PHSCAN - A lightweight port scanner written in C.
+# PHSCAN - A lightweight port scanner written in C
 
 ## Mode of operation
 
